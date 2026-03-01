@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashFood | Bebidas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>Nuestras Bebidas</header>
+    <div class="contenedor">
+
+    <div class="tarjeta">
+        <img src="soda.png" alt="Turbo Soda">
+        <h3>Turbo Soda</h3>
+        <p>$15.00</p>
+        <button class="btn-accion"
+        onclick="seleccionarComida('Turbo Soda', 15)">Seleccionar</button>
+        <p id="msg-1"
+        class="mensaje-exito">¡Añadido!</p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="malteada.png" alt="Malteada">
+        <h3>Turbo Malteada</h3>
+        <p>$14.00</p>
+        <button class="btn-accion"
+        onclick="seleccionarComida('Turbo Malteada', 14)">Seleccionar</button>
+        <p id="msg-2"
+        class="mensaje-exito">¡Añadido!</p>
+    </div>
+
+    </div>
+
+    <br>
+   <a href="index.html"
+    class="btn-accion" style="margin-top: 20px;">Volver al Menú</a>
+
+<footer>
+    <div class="footer-content">
+        <h3>¡Contactanos!</h3>
+        <p>Pide a domicilio o síguenos en nuestras redes:</p>
+
+        <div class="social-links">
+            <a href="https://wa.me/67745596"
+            target="_blank">WhatsApp</a>
+            <a href="#"
+            target="_blank">Instagram</a>
+            <a href="#"
+            target="_blank">Facebook</a>
+    </div>
+    
+    <p class="copyrigth">&copy; 2026 FlashFood. Entrega a la velocidad de la luz.</p>
+    </div>
+
+</footer>
+
+   <script>
+    console.log("¡El sistema de FlashFood está activado!");
+
+    function seleccionarComida(nombre, precio) {
+        alert("¡Añadido al pedido! " + nombre + " ($" + precio + ")");
+        
+        const pedido = { item: nombre, costo: precio };
+
+        localStorage.setItem('ultimo_pedido', JSON.stringify(pedido));
+    }
+</script>
+    
+</body>
+</html>
